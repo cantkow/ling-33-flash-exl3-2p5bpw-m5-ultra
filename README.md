@@ -140,9 +140,26 @@ Live interactive results (side-by-side Before/After replies and full Chain of Th
 | structured | 18/18 obey, drafted == plain 12/12; a bad regex -> 400 |
 | tools | 5/5 tool cases right |
 
+## WebGL2 GPU Demos, Torchlight Depths & 3D Voxel Suites
+
+All five core WebGL2 GPU shaders (`demo-suite`), the self-playing 3D isometric game (`torchlight-depths`), and all three 3D voxel scenes (`voxel`, `voxel-coral`, `voxel-demo94`) were measured in both Thinking Off (`direct`) and Thinking On (`thinking`) modes and published to [`recipes.c21r.com`](https://recipes.c21r.com/target/ling-33-flash-exl3-2p5bpw-dspark-m5-ultra-512/).
+
+| Suite / Scene | Run | First-Shot Pass | Rendered | Notes & Live Link |
+|---|---|---:|---:|---|
+| `black-hole-lensing` | [`20261226-135711-demo-suite`](https://recipes.c21r.com/target/ling-33-flash-exl3-2p5bpw-dspark-m5-ultra-512/20261226-135711-demo-suite/) | **2/2** | **2/2** | 46.3 tok/s avg, `zfight=0px`, [Live Demo](https://recipes.c21r.com/demos/ling-33-flash-exl3-2p5bpw-dspark-m5-ultra-512/black-hole-lensing.thinking.scene.html) |
+| `fractal-golden-cathedral` | `20261226-135711-demo-suite` | **1/2** | **2/2** | Thinking PASS (39.6 tok/s), [Live Demo](https://recipes.c21r.com/demos/ling-33-flash-exl3-2p5bpw-dspark-m5-ultra-512/fractal-golden-cathedral.thinking.scene.html) |
+| `gpu-curl-particles` | `20261226-135711-demo-suite` | 0/2 | **1/2** | Thinking rendered on repair 2/2 (57.7 tok/s), [Live Demo](https://recipes.c21r.com/demos/ling-33-flash-exl3-2p5bpw-dspark-m5-ultra-512/gpu-curl-particles.thinking.scene.html) |
+| `chrome-glass-kinetics` | `20261226-135711-demo-suite` | **1/2** | **1/2** | Thinking PASS (38.0 tok/s), [Live Demo](https://recipes.c21r.com/demos/ling-33-flash-exl3-2p5bpw-dspark-m5-ultra-512/chrome-glass-kinetics.thinking.scene.html) |
+| `navier-stokes-cymatics` | `20261226-135711-demo-suite` | **1/2** | **2/2** | Thinking PASS (39.8 tok/s), [Live Demo](https://recipes.c21r.com/demos/ling-33-flash-exl3-2p5bpw-dspark-m5-ultra-512/navier-stokes-cymatics.thinking.scene.html) |
+| `torchlight-depths` | [`20261226-170254-torchlight-depths`](https://recipes.c21r.com/target/ling-33-flash-exl3-2p5bpw-dspark-m5-ultra-512/20261226-170254-torchlight-depths/) | 0/2 | **1/2** | Direct rendered (47.5 FPS, 81.2 tok/s avg), [Play Live](https://recipes.c21r.com/demos/ling-33-flash-exl3-2p5bpw-dspark-m5-ultra-512/torchlight-depths.direct.scene.html) |
+| `terraced-aqueduct-glasshouse` | [`20261226-183243-voxel`](https://recipes.c21r.com/target/ling-33-flash-exl3-2p5bpw-dspark-m5-ultra-512/20261226-183243-voxel/) | 0/2 | **2/2** | 42.1 tok/s avg, [3D Scene](https://recipes.c21r.com/voxel/ling-33-flash-exl3-2p5bpw-dspark-m5-ultra-512/terraced-aqueduct-glasshouse.thinking.scene.html) |
+| `sunken-coral-metro` | [`20261226-190229-voxel-coral`](https://recipes.c21r.com/target/ling-33-flash-exl3-2p5bpw-dspark-m5-ultra-512/20261226-190229-voxel-coral/) | 0/2 | **2/2** | Thinking `cop=0`, `dup=0`, `zfight=25px` (45.0 tok/s avg), [3D Scene](https://recipes.c21r.com/voxel/ling-33-flash-exl3-2p5bpw-dspark-m5-ultra-512/sunken-coral-metro.thinking.scene.html) |
+| `second-voxelity-94` | [`20261226-214240-voxel-demo94`](https://recipes.c21r.com/target/ling-33-flash-exl3-2p5bpw-dspark-m5-ultra-512/20261226-214240-voxel-demo94/) | 0/2 | 0/2 | 43.0 tok/s avg (render errors in direct/thinking) |
+
 ## Related Links
 
 - **Live Target Dossier:** https://recipes.c21r.com/target/ling-33-flash-exl3-2p5bpw-dspark-m5-ultra-512/
+- **Ling-3.3-flash Family Hub & Live Demos:** https://recipes.c21r.com/models/ling-3-3-flash/ | [WebGL2 Demos](https://recipes.c21r.com/modalities/demos/) | [3D Voxels](https://recipes.c21r.com/modalities/voxel/) | [3D Games](https://recipes.c21r.com/modalities/games/)
 - **Universal Weights (Hugging Face):** https://huggingface.co/BobClawblaw/Ling-3.3-flash-EXL3-2.5bpw-mul1
 - **2x NVIDIA DGX Spark Recipe:** https://github.com/cantkow/ling-33-flash-exl3-2p5bpw-2x-dgx-sparks
 - **1x M5 Ultra FITQ 2.0 2.5 bpw (`fq2p5`) Recipe:** https://github.com/cantkow/ling-33-flash-fitq2-2p5bpw-m5-ultra
