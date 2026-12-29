@@ -10,7 +10,7 @@ Run the **550B-parameter (`inclusionAI/Ling-3.3-flash`, hybrid KDA + MLA + Baili
 |---|---:|---|
 | **Checkpoint & Pinned Weight SHA** | **`178.12 GiB`** | [`BobClawblaw/Ling-3.3-flash-EXL3-2.5bpw-mul1`](https://huggingface.co/BobClawblaw/Ling-3.3-flash-EXL3-2.5bpw-mul1) @ `9df8bfde36be` (`178.08 GiB` weights, universal FP8 backbone) |
 | **Official Drafter** | **BF16 DSpark** | [`inclusionAI/Ling-3.3-flash-dspark`](https://huggingface.co/inclusionAI/Ling-3.3-flash-dspark) (clean weights `5f452e1905d3`, config `209b980dcb8f`, `block_size=5`, `block=4.17ms, target(1=62.00ms, 6=68.24ms)`) |
-| **Engine PR & Commit** | **PR `#12052` (`d7d8d150de`)** | [`cantkow/TensorFold`](https://github.com/cantkow/TensorFold) `pr/ling33-metal-quant` (measured run commit `7ce16ac88c`) |
+| **Engine PR & Commit** | **PR `#12052` (`38c2f49a2a`)** | [`cantkow/TensorFold`](https://github.com/cantkow/TensorFold) `pr/ling33-metal-quant` (measured run commit `7ce16ac88c`) |
 | **Context / Cold Load** | **`1,048,576` tok / `26.1s`** | Single M5 Ultra 512 GB, `TF_LING_BACKBONE=bf16`, `1.77 GiB` Qwen3-MoE-ViT vision tower, warm prefix cache enabled |
 | **Speculative Decode** | **`47.0 tok/s` (`3.09x`)** | vs `15.2 tok/s` plain (`53.4` code, `55.6` structured), **`4/4` EXACT** greedy parity, `3.39 tok/rnd`, `48%` accept, `72.1 ms/rnd` |
 | **Cold Prefill (`4.1K / 16.4K / 32.8K`)** | **`997.6 / 1,014.6 / 975.2 tok/s (4.1K / 16.4K / 32.8K)`** | 4,142 tok: 997.6 tok/s (4.15s); 16,428 tok: 1,014.6 tok/s (16.19s); 32,813 tok: 975.2 tok/s (33.65s) |
@@ -57,7 +57,7 @@ hf download inclusionAI/Ling-3.3-flash-dspark config.json \
 git clone --branch pr/ling33-metal-quant --single-branch \
   https://github.com/cantkow/TensorFold.git ~/github/TensorFold
 cd ~/github/TensorFold
-git checkout d7d8d150de
+git checkout 38c2f49a2a
 zig build native -Doptimize=ReleaseFast
 ```
 
